@@ -44,7 +44,7 @@ Este diagrama ilustra o relacionamento entre as principais entidades do domínio
 <img width="350" alt="Diagrama de Classes Principais" src="https://github.com/user-attachments/assets/65bbdb2c-24d9-44f5-9d43-ecfa3ea8de22" />
 
 ---
-## 4.4 - Propriedades e Princípios de Projeto
+## 4.3 - Propriedades e Princípios de Projeto
 
 A qualidade do código-fonte foi guiada por princípios de projeto de software estabelecidos.
 
@@ -63,7 +63,7 @@ Este princípio foi aplicado em toda a aplicação backend com o uso da anotaç�
 * **Isolamento de Dados do Usuário:** Para todas as operações críticas (listar, editar, excluir transações), o sistema primeiro identifica o usuário autenticado através do seu token JWT. A lógica de negócio na camada de `Service` então verifica se o dado a ser modificado pertence de fato àquele usuário, comparando os IDs. Isso impede que um usuário acesse ou modifique os dados de outra pessoa.
 
 ---
-## 4.5 - Métricas do Código-Fonte
+## 4.4 - Métricas do Código-Fonte
 
 * **Tamanho:**
     * **Backend (Java/Spring):** [A SER PREENCHIDO COM O NÚMERO DE LINHAS DE CÓDIGO]
