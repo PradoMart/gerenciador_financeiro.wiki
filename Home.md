@@ -1,6 +1,31 @@
 # 1 - Introdução
 
-## 1.1 - Descrição Geral do Sistema
+## 1.1 - Análise do Logotipo: Aplicativo de Controle de Finanças Pessoais
+<img width="350" alt="logo_projeto" src="https://github.com/user-attachments/assets/8bb934ff-aedc-4c27-bca6-2bc5b30a5e20" />
+
+Este logotipo representa um aplicativo de controle de finanças pessoais, comunicando os principais benefícios e funcionalidades da ferramenta de forma visual e moderna.
+
+**Elementos e Significado:**
+
+* **Gráfico de Barras Crescentes (Azul Escuro):** Simboliza o **crescimento e o progresso financeiro**, como o aumento de economias e investimentos, refletindo a jornada do usuário rumo à saúde financeira.
+* **Gráfico de Pizza (Ciano):** Representa a **organização e a clareza** na categorização de despesas e receitas, facilitando a visualização e gestão do orçamento.
+* **Fatia Dourada Acentuada:** Destaca **insights valiosos, oportunidades de economia** ou o alcance de metas financeiras, simbolizando o "valor" e a "inteligência" que o aplicativo oferece.
+
+**Design e Cores:**
+
+* **Estilo Flat e Minimalista:** Sugere uma interface de aplicativo moderna, limpa e intuitiva.
+* **Cores:**
+    * **Azul Escuro:** Confiabilidade, segurança e profissionalismo.
+    * **Ciano:** Clareza, simplicidade e modernidade.
+    * **Dourado:** Riqueza, sucesso e recompensa.
+
+**Conclusão:**
+
+O logotipo combina crescimento, organização e insights, criando uma identidade visual que promete ao usuário o controle e o poder de melhorar sua vida financeira de forma eficaz e acessível.
+
+---
+
+## 1.2 - Descrição Geral do Sistema
 
 O "Gestor Financeiro Pessoal" é uma aplicação web desenvolvida para auxiliar usuários no controle de suas finanças pessoais. O sistema permite o registro detalhado de receitas e despesas, a categorização dinâmica de cada transação e a visualização inteligente dos dados através de um dashboard interativo.
 
@@ -14,7 +39,7 @@ As principais funcionalidades da aplicação incluem:
 
 ---
 
-## 1.2 - Motivação
+## 1.3 - Motivação
 
 A escolha de desenvolver um gestor financeiro pessoal foi motivada por três fatores principais:
 
